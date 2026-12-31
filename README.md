@@ -4,6 +4,10 @@ Four notebooks that simulate chemical processes and work out what they cost, usi
 
 **These are study notebooks.** They follow the [BioSTEAM tutorials](https://biosteam.readthedocs.io/), and much of the code is theirs. I worked through them in August 2024.
 
+<img src="images/distillation-flowsheet.png" width="100%" alt="Flowsheet of a distillation column with its condenser, reflux drum, pump and reboiler.">
+
+*A distillation column separating ethanol from water, drawn by BioSTEAM from the simulation.*
+
 ## Notebooks
 
 | Notebook | What it covers |
@@ -14,6 +18,12 @@ Four notebooks that simulate chemical processes and work out what they cost, usi
 | [Techno-economic analysis](TEA.ipynb) | Cash flow, production cost and rate of return for a sugarcane ethanol plant |
 
 The repository name mentions life cycle assessment (LCA), but there are no LCA notebooks here yet.
+
+## Inside the column
+
+<img src="images/mccabe-thiele.png" width="60%" alt="McCabe-Thiele diagram for the ethanol and water column, showing 31 stages with the feed at stage 26.">
+
+The stepped line counts the stages the column needs: 31, with the feed entering at stage 26.
 
 ## Running them
 
